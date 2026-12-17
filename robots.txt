@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://[[your-domain]].com/sitemap.xml
+Sitemap: https://mhmdsydbo8aly90-spec.github.io/elkatatbah/sitemap.xml

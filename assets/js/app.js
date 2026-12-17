@@ -2,9 +2,6 @@
 (function () {
   'use strict';
 
-  /* ---- WhatsApp number used by the form. Replace the placeholder here too. ---- */
-  var WA_NUMBER = '[[201000000000]]';
-
   /* ---- Sticky header ---- */
   var header = document.querySelector('.site-header');
   function onScroll() {
@@ -74,64 +71,19 @@
   var year = document.getElementById('year');
   if (year) year.textContent = String(new Date().getFullYear());
 
-  /* ---- Contact form -> WhatsApp ---- */
+  /* ---- Contact form: not connected yet ----
+     No destination exists, so the form is inert: it never builds a link, never
+     opens WhatsApp and never sends anything. The submit button is disabled in the
+     markup; this handler covers Enter-key submits and says so plainly. */
   var form = document.getElementById('lead-form');
   var status = document.getElementById('form-status');
   if (form) {
     form.addEventListener('submit', function (e) {
       e.preventDefault();
-      var name = form.querySelector('#name');
-      var phone = form.querySelector('#phone');
-      var ok = true;
-
-      [name, phone].forEach(function (input) {
-        var field = input.closest('.field');
-        var empty = !input.value.trim();
-        field.classList.toggle('has-error', empty);
-        if (empty) ok = false;
-      });
-      if (!ok) {
-        if (status) {
-          status.classList.add('is-error');
-          status.textContent = 'محتاجين الاسم ورقم الموبايل عشان نقدر نرد عليك.';
-        }
-        return;
-      }
-
-      if (WA_NUMBER.indexOf('[[') !== -1) {
-        if (status) {
-          status.classList.add('is-error');
-          status.textContent = 'الفورم جاهز، بس رقم الواتساب لسه مكان مؤقت. استبدله في الموقع الأول (التفاصيل في README).';
-        }
-        return;
-      }
-
-      var service = form.querySelector('#service');
-      var area = form.querySelector('#area');
-      var message = form.querySelector('#message');
-      var lines = [
-        'طلب جديد من موقع ELKATATBAH',
-        'الاسم: ' + name.value.trim(),
-        'الموبايل: ' + phone.value.trim(),
-        'الخدمة: ' + (service ? service.value : '')
-      ];
-      if (area && area.value.trim()) lines.push('المساحة: ' + area.value.trim());
-      if (message && message.value.trim()) lines.push('تفاصيل: ' + message.value.trim());
-
-      var url = 'https://wa.me/' + WA_NUMBER.replace(/[^0-9]/g, '') + '?text=' + encodeURIComponent(lines.join('\n'));
-      window.open(url, '_blank', 'noopener');
       if (status) {
-        status.classList.remove('is-error');
-        status.textContent = 'فتحنا واتساب برسالة جاهزة — ابعت الرسالة وهنرد عليك في أقرب وقت.';
+        status.classList.add('is-error');
+        status.textContent = 'النموذج لسه مش متوصل، فمش بيبعت لحد. / This form is not connected yet and does not send anywhere.';
       }
-      form.reset();
-    });
-
-    form.querySelectorAll('input, select, textarea').forEach(function (el) {
-      el.addEventListener('input', function () {
-        var field = el.closest('.field');
-        if (field) field.classList.remove('has-error');
-      });
     });
   }
 })();
