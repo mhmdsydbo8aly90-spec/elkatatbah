@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://[[your-domain]].com/index.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://[[your-domain]].com/products.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://[[your-domain]].com/about.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://[[your-domain]].com/land.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://[[your-domain]].com/contact.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://[[your-domain]].com/products/green-whole.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://[[your-domain]].com/products/green-sliced.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://[[your-domain]].com/products/green-pitted.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://[[your-domain]].com/products/green-stuffed.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://[[your-domain]].com/products/black-whole.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://[[your-domain]].com/products/black-sliced.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://[[your-domain]].com/products/evoo.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://[[your-domain]].com/products/olive-oil-bulk.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://[[your-domain]].com/products/cucumber-pickles.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://[[your-domain]].com/products/turnip-pickles.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://[[your-domain]].com/products/mixed-pickles.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://[[your-domain]].com/en/index.html</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://[[your-domain]].com/en/products.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://[[your-domain]].com/en/about.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://[[your-domain]].com/en/land.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://[[your-domain]].com/en/contact.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://[[your-domain]].com/en/products/green-whole.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://[[your-domain]].com/en/products/green-sliced.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://[[your-domain]].com/en/products/green-pitted.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://[[your-domain]].com/en/products/green-stuffed.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://[[your-domain]].com/en/products/black-whole.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://[[your-domain]].com/en/products/black-sliced.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://[[your-domain]].com/en/products/evoo.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://[[your-domain]].com/en/products/olive-oil-bulk.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://[[your-domain]].com/en/products/cucumber-pickles.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://[[your-domain]].com/en/products/turnip-pickles.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://[[your-domain]].com/en/products/mixed-pickles.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+</urlset>
